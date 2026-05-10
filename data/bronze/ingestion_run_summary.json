@@ -1,0 +1,32 @@
+[
+  {
+    "batch_id": "3d6f68e0-f1ce-4c50-be37-b622c26615f7",
+    "started_at": "2026-05-07T02:06:02.259618+00:00",
+    "weather_records": 7,
+    "gps_records": 5,
+    "errors": [],
+    "ended_at": "2026-05-07T02:06:08.773604+00:00",
+    "duration_s": 6.514,
+    "status": "SUCCESS"
+  },
+  {
+    "batch_id": "f41ae103-de0d-4420-b5e7-1f74def9ece6",
+    "started_at": "2026-05-07T02:06:10.280570+00:00",
+    "weather_records": 7,
+    "gps_records": 5,
+    "errors": [],
+    "ended_at": "2026-05-07T02:06:13.613853+00:00",
+    "duration_s": 3.333,
+    "status": "SUCCESS"
+  },
+  {
+    "batch_id": "a972b90a-a6b5-419e-a24c-a7aa81d3b890",
+    "started_at": "2026-05-07T02:06:15.123512+00:00",
+    "weather_records": 7,
+    "gps_records": 5,
+    "errors": [],
+    "ended_at": "2026-05-07T02:06:18.228847+00:00",
+    "duration_s": 3.105,
+    "status": "SUCCESS"
+  }
+]

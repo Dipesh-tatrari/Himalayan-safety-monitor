@@ -1,0 +1,19 @@
+2026-05-07T07:36:02 | INFO     | BronzeLayer                  | ======================================================================
+2026-05-07T07:36:02 | INFO     | BronzeLayer                  |   HIMALAYAN TREKKING SAFETY MONITOR — BRONZE LAYER STARTUP
+2026-05-07T07:36:02 | INFO     | BronzeLayer                  |   Cycles: 3 | Interval: 1.5s
+2026-05-07T07:36:02 | INFO     | BronzeLayer                  | ======================================================================
+2026-05-07T07:36:02 | INFO     | BronzeLayer                  | WeatherIngester | Initialised | API=https://api.open-meteo.com/v1/forecast | timeout=8s
+2026-05-07T07:36:02 | INFO     | BronzeLayer                  | TrekkerSimulator | Seeded RNG with seed=42
+2026-05-07T07:36:02 | INFO     | BronzeLayer                  | TrekkerSimulator | Initialised 5 trekking groups.
+2026-05-07T07:36:02 | INFO     | BronzeLayer                  | BronzeIngestionPipeline | Ready.
+2026-05-07T07:36:02 | INFO     | BronzeLayer                  | Cycle 1 / 3
+2026-05-07T07:36:02 | INFO     | BronzeLayer                  | BronzeIngestionPipeline | Phase 1 — Weather Fetch
+2026-05-07T07:36:08 | INFO     | BronzeLayer                  | BronzeIngestionPipeline | Phase 2 — GPS Ping Simulation
+2026-05-07T07:36:10 | INFO     | BronzeLayer                  | Cycle 2 / 3
+2026-05-07T07:36:10 | INFO     | BronzeLayer                  | BronzeIngestionPipeline | Phase 1 — Weather Fetch
+2026-05-07T07:36:13 | INFO     | BronzeLayer                  | BronzeIngestionPipeline | Phase 2 — GPS Ping Simulation
+2026-05-07T07:36:15 | INFO     | BronzeLayer                  | Cycle 3 / 3
+2026-05-07T07:36:15 | INFO     | BronzeLayer                  | BronzeIngestionPipeline | Phase 1 — Weather Fetch
+2026-05-07T07:36:18 | INFO     | BronzeLayer                  | BronzeIngestionPipeline | Phase 2 — GPS Ping Simulation
+2026-05-07T07:36:18 | INFO     | BronzeLayer                  | 
+Bronze Ingestion Complete | Cycles=3 | Weather=21 | GPS=15 | Errors=0

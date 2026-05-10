@@ -1,0 +1,53 @@
+# ============================================================
+# .gitignore — Himalayan Trekking Safety Monitor
+# ============================================================
+
+# ── Secrets — NEVER commit these ─────────────────────────────
+.streamlit/secrets.toml
+*.env
+.env.*
+
+# ── Delta Table data — too large for Git ─────────────────────
+# Push to S3/ADLS/GCS for production; generate locally via ETL
+data/
+!data/.gitkeep
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────
+venv/
+.venv/
+env/
+himalayan_env/
+*.venv
+
+# ── IDEs ─────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+bronze_ingestion.log
+silver_etl.log
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+desktop.ini

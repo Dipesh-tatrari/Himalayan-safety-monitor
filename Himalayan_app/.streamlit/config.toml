@@ -1,0 +1,14 @@
+[theme]
+base                     = "dark"           # Dark mode foundation
+primaryColor             = "#E5534B"        # Red — buttons, sliders, active tab underline
+backgroundColor          = "#0D1117"        # Main page background (GitHub dark)
+secondaryBackgroundColor = "#161B22"        # Cards, sidebars, input fields
+textColor                = "#E6EDF3"        # All body text
+font                     = "monospace"      # JetBrains Mono feel throughout
+
+[server]
+headless                 = true             # No browser auto-open warning in containers
+runOnSave                = true             # Hot-reload when you edit any .py file
+
+[browser]
+gatherUsageStats         = false            # Don't send telemetry to Streamlit cloud

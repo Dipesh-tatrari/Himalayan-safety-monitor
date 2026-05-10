@@ -1,0 +1,26 @@
+# ============================================================
+# Himalayan Trekking Safety Monitor — requirements.txt
+# Streamlit Community Cloud + local deployment
+# Python 3.10+ required
+# ============================================================
+
+# ── Web framework ────────────────────────────────────────────
+streamlit>=1.57.0,<2.0.0
+
+# ── Delta Lake (ACID storage, time travel, schema enforcement)
+deltalake>=1.5.0,<2.0.0
+pyarrow>=14.0.0,<25.0.0
+
+# ── Data processing ──────────────────────────────────────────
+pandas>=2.0.0,<3.0.0
+numpy>=1.26.0,<2.0.0
+
+# ── Interactive mapping ───────────────────────────────────────
+folium>=0.18.0,<1.0.0
+streamlit-folium>=0.18.0,<1.0.0
+
+# ── Visualisation ─────────────────────────────────────────────
+plotly>=5.18.0,<7.0.0
+
+# ── HTTP (Bronze weather API ingestion) ───────────────────────
+requests>=2.31.0,<3.0.0

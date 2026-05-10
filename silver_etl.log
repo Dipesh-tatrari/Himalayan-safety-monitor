@@ -1,0 +1,35 @@
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | Python 3.13.13 | Silver ETL pipeline starting…
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | BronzeExtractor | Initialised.
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | SilverTransformer | Initialised | processing_id=f1f7d60e-06f4-4a74-9905-f2be3283a38e
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | SilverValidator | Initialised.
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | SilverETLPipeline | Initialised | processing_id=f1f7d60e-06f4-4a74-9905-f2be3283a38e
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   SILVER ETL PIPELINE — START
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   processing_id = f1f7d60e-06f4-4a74-9905-f2be3283a38e
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | SilverTransformer | Deduplicating GPS pings (HashSet, O(N))…
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | SilverTransformer | Dedup complete | input=15 | kept=15 | removed=0
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | SilverTransformer | Annotating data-quality flags (vectorised)…
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | SilverTransformer | DQ flags | OOB=0 | Noisy=0 | BattLow=0 | SigWeak=6 | Resting=1
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | SilverTransformer | Building weather reference (latest-per-location)…
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | SilverTransformer | Weather reference: 7 unique stations
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | SilverTransformer | Enriching 15 GPS pings (spatial join + risk score)…
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | SilverValidator | Running validation suite (V1–V6)…
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | SilverWriter | Casting 15 rows to PyArrow schema…
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   SILVER ETL PIPELINE — COMPLETE
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   Processing ID     : f1f7d60e-06f4-4a74-9905-f2be3283a38e
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   Duration          : 0.829s
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   Validation Passed : True
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | 
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   Bronze GPS Rows   : 15 (v2)
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   Bronze Weather    : 21 (v2)
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | 
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   Dedup Removed     : 0
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   Out-of-Bounds     : 0 (flagged, kept)
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   Noisy GPS         : 0 (flagged, kept)
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   Clean Pings       : 15
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   Weather Joined    : 15
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   Weather Unjoined  : 0
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | 
+2026-05-07T07:36:41 | INFO     | SilverLayer                      | 
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   Silver Rows       : 15
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   Silver Path       : ./data/silver/trekker_status
+2026-05-07T07:36:41 | INFO     | SilverLayer                      |   Delta Version     : v0
